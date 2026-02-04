@@ -1,0 +1,9 @@
+__pycache__/
+*.exe
+*.csv
+*.json
+accessToken.txt
+.ipynb_checkpoints/
+ag_models_sell_label_wfv_2024-12-11/
+*.pkl
+*.joblib
